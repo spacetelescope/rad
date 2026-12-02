@@ -46,17 +46,9 @@ properties:
     archive_catalog:
       datatype: nvarchar(3)
       destination: [WFIMSOSCatalog.season, WFIMSOSDQA.season]
-  period:
-    title: GBTDS Period
-    description: GBTDS period covered by the DQA artifact, when the artifact is period-specific. Example value 'p01'.
-    type: string
-    maxLength: 3
-    archive_catalog:
-      datatype: nvarchar(3)
-      destination: [WFIMSOSDQA.period]
   sequence:
     title: Sequence
-    description: Processing sequence covered by the DQA artifact, when applicable. Example value 's1'.
+    description: Periodic processing epoch covered by the DQA artifact, when applicable. Example value 'e01'.
     type: string
     maxLength: 3
     archive_catalog:
