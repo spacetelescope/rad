@@ -9,16 +9,32 @@ type: object
 properties:
   catalog_id:
     title: Catalog ID
-    description: Unique ID number for this catalog
+    description: ID of the G1DP catalog run that created the G1DP file(s).  Example value '42'
     type: integer
     archive_catalog:
       datatype: int
       destination: [WFISpecCatalog.catalog_id]
   file_number:
     title: File Number
-    description: File number for this catalog file (e.g., 1)
+    description: Sequence number of this file within a multi-file catalog set, used for unique filenames.  Example value '1'
     type: integer
     archive_catalog:
       datatype: int
       destination: [WFISpecCatalog.file_number]
-required: [catalog_id, file_number]
+  version_g1dp_software:
+    title: G1DP Software Version
+    description: The version of the G1DP software (roman-gdps-g1dp repository) that created this file.  Example value '2.3.0'
+    type: string
+    maxLength: 128
+    archive_catalog:
+      datatype: nvarchar(128)
+      destination: [WFISpecCatalog.version_g1dp_software]
+  version_g1dp_ref:
+    title: G1DP Reference Files Version
+    description: The version of the set of G1DP reference files used (e.g., spectral templates, line lists).  Example value '1.4.0'
+    type: string
+    maxLength: 128
+    archive_catalog:
+      datatype: nvarchar(128)
+      destination: [WFISpecCatalog.version_g1dp_ref]
+required: [catalog_id, file_number, version_g1dp_software, version_g1dp_ref]
