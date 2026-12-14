@@ -15,7 +15,7 @@ properties:
       Proposal Tool (APT) segment plan in a pass. A segment may include
       multiple traversals of mosaic pattern(s), with element wheel moves
       occurring between observations. The allowed range of segment
-      numbers is 001 to 999 inclusive.
+      numbers is 001 to 999 inclusive. Same keyword as meta.observation.segment in L1 and L2 files. Example value '1'.
     type: integer
     archive_catalog:
       datatype: smallint
@@ -27,7 +27,7 @@ properties:
       which is a sequence of exposures executed without interruption,
       including dither patterns. A visit corresponds to one tile of the
       selected mosaic pattern. The allowed range of visit numbers is 001
-      to 999 inclusive.
+      to 999 inclusive. Same keyword as meta.observation.visit in L1 and L2 files. Example value '1'.
     type: integer
     archive_catalog:
       datatype: smallint
@@ -44,7 +44,7 @@ properties:
       and "eeee" is the exposure number. The observation identifier is
       the complete concatenation of the visit_id +
       visit_file_statement (visit_file_group + visit_file_sequence +
-      visit_file_activity) + exposure.
+      visit_file_activity) + exposure. Same keyword as meta.observation.observation_id in L1 and L2 files. Example value '0101201002001007001031050003'.
     type: string
     maxLength: 28
     archive_catalog:
@@ -52,7 +52,7 @@ properties:
       destination: [WFISpec.observation_id, WFISpecLocation.observation_id]
   exptime:
     title: Exposure time
-    description: Effective exposure time (s) of the L2 spectral image the product was made from (exposure.effective_exposure_time).  Example value '190.22'
+    description: Effective exposure time (s) of the L2 spectral image the product was made from. Same value as meta.exposure.effective_exposure_time in the input L2 file. Example value '190.22'.
     type: number
     archive_catalog:
       datatype: float
@@ -60,18 +60,18 @@ properties:
   pa_aperture:
     title: Aperture Position Angle (deg)
     description: >
-      Position angle in degrees of the aperture ideal Y axis
+      Position angle in degrees of the aperture's ideal Y axis
       relative to the V3 axis of the spacecraft. This information
       comes from the Science Instrument Aperture File (SIAF) in the
       Science Operations Center (SOC) Project Reference Database
-      (PRD). Copied from meta.pointing.pa_aperture in the input L2 file.
+      (PRD). Same keyword as meta.pointing.pa_aperture in L1 and L2 files. Example value '-127.98'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.pa_aperture, WFISpecLocation.pa_aperture]
   wcs_field_center_ra:
     title: Field Center RA
-    description: Right Ascension (deg) of the exposure's target position (pointing.target_ra), corrected by the G2DP WCS update. The same for all detectors in the exposure. The J2000 Earth Centered Inertial (ECI) frame is used.  Example value '270.0'
+    description: Right Ascension (deg) of the exposure's target position (pointing.target_ra), corrected by the G2DP WCS update. The same for all detectors in the exposure. The International Celestial Reference System (ICRS) is used. Example value '270.0'.
     type: number
     archive_catalog:
       datatype: float
@@ -79,7 +79,7 @@ properties:
         [WFISpec.wcs_field_center_ra, WFISpecLocation.wcs_field_center_ra]
   wcs_field_center_dec:
     title: Field Center Dec
-    description: Declination (deg) of the exposure's target position (pointing.target_dec), corrected by the G2DP WCS update. The same for all detectors in the exposure. The J2000 Earth Centered Inertial (ECI) frame is used.  Example value '66.0'
+    description: Declination (deg) of the exposure's target position (pointing.target_dec), corrected by the G2DP WCS update. The same for all detectors in the exposure. The International Celestial Reference System (ICRS) is used. Example value '66.0'.
     type: number
     archive_catalog:
       datatype: float

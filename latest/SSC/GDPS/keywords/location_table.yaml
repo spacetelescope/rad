@@ -9,7 +9,7 @@ type: object
 properties:
   num_src:
     title: Nsrc
-    description: The number of sources in the Spectra Location Table file.  Example value '500'
+    description: The number of sources in the Spectra Location Table file. Example value '500'.
     type: integer
     archive_catalog:
       datatype: int

@@ -11,7 +11,7 @@ properties:
     title: Skycell Name
     description: >
       Name of the skycell in the Roman sky tessellation to
-      which this product corresponds.
+      which this product corresponds. Same keyword as meta.wcsinfo.skycell_name in L3 files. Example value '270p65x61y45'.
     type: string
     maxLength: 30
     archive_catalog:
@@ -19,14 +19,14 @@ properties:
       destination: [WFISpec.skycell_name]
   skycell_ra:
     title: Right Ascension of Skycell Center (deg)
-    description: Right ascension in units of degrees at the center of the skycell.
+    description: Right ascension in units of degrees at the center of the skycell. The International Celestial Reference System (ICRS) is used. Same value as meta.wcsinfo.ra in L3 skycell files. Example value '269.83'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.skycell_ra]
   skycell_dec:
     title: Declination of Skycell Center (deg)
-    description: Declination in units of degrees at the center of the skycell.
+    description: Declination in units of degrees at the center of the skycell. The International Celestial Reference System (ICRS) is used. Same value as meta.wcsinfo.dec in L3 skycell files. Example value '66.04'.
     type: number
     archive_catalog:
       datatype: float

@@ -9,7 +9,7 @@ type: object
 properties:
   wl_contamination_range:
     title: Wl Contamination Range
-    description: Observed wavelength range (in unit_wl) of overlapping spectra over which the contamination is estimated.  Example value '[1400.0, 1600.0]'
+    description: Observed wavelength range (in unit_wl) of overlapping spectra over which the contamination is estimated. Example value '[1400.0, 1600.0]'.
     type: string
     maxLength: 128
     archive_catalog:
@@ -17,14 +17,14 @@ properties:
       destination: [WFISpec.wl_contamination_range]
   wl_reference:
     title: Wl Reference
-    description: Reference wavelength (in unit_wl) of the Calibration Data Pipeline optical model. Coefficients in the spectral location table are evaluated using the trace position corresponding to this reference wavelength.  Example value '1550.0'
+    description: Reference wavelength (in unit_wl) of the Calibration Data Pipeline optical model. Coefficients in the spectral location table are evaluated using the trace position corresponding to this reference wavelength. Example value '1550.0'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.wl_reference]
   wl_snr_global_range:
     title: Wl Snr Global Range
-    description: Wavelength range (in unit_wl) over which the global SNR is measured.  Example value '[750.0, 1930.0]'
+    description: Wavelength range (in unit_wl) over which the global SNR is measured. Example value '[750.0, 1930.0]'.
     type: string
     maxLength: 128
     archive_catalog:
@@ -32,7 +32,7 @@ properties:
       destination: [WFISpec.wl_snr_global_range]
   unit_flux:
     title: Unit of flux
-    description: Unit of the flux density. SI units are used.  Example value 'W m-2 nm-1'
+    description: Unit of the flux density. SI units are used. Example value 'W m-2 nm-1'.
     type: string
     maxLength: 32
     archive_catalog:
@@ -40,7 +40,7 @@ properties:
       destination: [WFISpec.unit_flux]
   unit_wl:
     title: Unit of wavelength
-    description: Unit of the wavelength. SI units are used.  Example value 'nm'
+    description: Unit of the wavelength. SI units are used. Example value 'nm'.
     type: string
     maxLength: 16
     archive_catalog:
@@ -48,7 +48,7 @@ properties:
       destination: [WFISpec.unit_wl]
   phot_filter_cut_off:
     title: Phot Filter Cut Off
-    description: The filter used for the G2DP magnitude cut off.  Example value 'F158'
+    description: The filter used for the G2DP magnitude cut off. Example value 'F158'.
     type: string
     maxLength: 128
     archive_catalog:

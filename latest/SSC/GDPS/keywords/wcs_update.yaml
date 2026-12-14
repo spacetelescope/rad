@@ -9,49 +9,49 @@ type: object
 properties:
   delta_ra:
     title: delta_ra
-    description: Shift in RA, in units of deg
+    description: Shift in RA, in units of deg. Example value '0.00012'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.delta_ra]
   delta_dec:
     title: delta_dec
-    description: Shift in Declination, in units of deg
+    description: Shift in Declination, in units of deg. Example value '-0.00008'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.delta_dec]
   std_ra:
     title: std_ra
-    description: Standard deviation for RA, in units of deg.
+    description: Standard deviation for RA, in units of deg. Example value '0.00003'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.std_ra]
   std_dec:
     title: std_dec
-    description: Standard deviation for the Declination, in units of deg.
+    description: Standard deviation for the Declination, in units of deg. Example value '0.00003'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.std_dec]
   delta_pa:
     title: delta_pa
-    description: Shift in rotation, in units of deg.
+    description: Shift in rotation (position angle), in units of deg. Example value '0.002'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.delta_pa]
   std_pa:
     title: std_pa
-    description: Standard deviation for rotation, in units of deg.
+    description: Standard deviation for rotation (position angle), in units of deg. Example value '0.0005'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.std_pa]
   nsrc_used:
     title: nsrc_used
-    description: The number of sources used to get the WCSUpdate solution.
+    description: The number of sources used to get the WCSUpdate solution. Example value '150'.
     type: integer
     archive_catalog:
       datatype: int

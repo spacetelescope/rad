@@ -9,7 +9,7 @@ type: object
 properties:
   detector:
     title: Wide Field Instrument (WFI) Detector Identifier
-    description: Name of the Wide Field Instrument (WFI) detector used.
+    description: Name of the Wide Field Instrument (WFI) detector used. Same keyword as meta.instrument.detector in L1 and L2 files. Example value 'WFI01'.
     type: string
     maxLength: 5
     archive_catalog:
