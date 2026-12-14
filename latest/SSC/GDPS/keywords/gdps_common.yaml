@@ -9,7 +9,7 @@ type: object
 properties:
   program:
     title: Program Number
-    description: |
+    description: >
       Identifier for the observing program. A program is an approved
       specification for a science, calibration, or engineering
       investigation to be pursued using Roman Space Telescope mission
@@ -32,7 +32,7 @@ properties:
           WFISpecLocation.program_complete,
         ]
   data_release_id:
-    title: Data Release ID
+    title: Data Release Identifier
     description: A label for the data release (if applicable). This keyword is optional and only populated for data release products.
     type: string
     maxLength: 120
@@ -46,12 +46,11 @@ properties:
         ]
   s_region:
     title: Spatial Region
-    description: |
-      The region of the sky enclosed by the data contained
-      within this file. This is given as a polygon stored as a string
-      with the vertices defined by a list of right ascension and
-      declination pairs in units of degrees. The J2000 Earth Centered
-      Inertial (ECI) frame is used.
+    description: >
+      The region of the sky enclosed by the pixel data
+      contained within this file. This is given as a polygon stored as
+      a string with the vertices defined by a list of right ascension
+      and declination pairs in units of degrees.
     type: string
     archive_catalog:
       datatype: nvarchar(max)
@@ -83,9 +82,9 @@ properties:
         ]
   optical_element:
     title: Wide Field Instrument (WFI) Optical Element
-    description: |
+    description: >
       Name of the optical element used to take the science
-      data ("grism" or "prism").
+      data.
     type: string
     maxLength: 20
     archive_catalog:

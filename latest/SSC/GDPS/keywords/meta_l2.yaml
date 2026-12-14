@@ -9,7 +9,7 @@ type: object
 properties:
   segment:
     title: Segment Number
-    description: |
+    description: >
       Identifier for the segment. A segment is the sequence
       of activities produced by each iteration of an Astronomer's
       Proposal Tool (APT) segment plan in a pass. A segment may include
@@ -22,7 +22,7 @@ properties:
       destination: [WFISpec.segment, WFISpecLocation.segment]
   visit:
     title: Visit Number
-    description: |
+    description: >
       A visit is the smallest scheduling unit for Roman,
       which is a sequence of exposures executed without interruption,
       including dither patterns. A visit corresponds to one tile of the
@@ -34,11 +34,10 @@ properties:
       destination: [WFISpec.visit, WFISpecLocation.visit]
   observation_id:
     title: Programmatic Observation Identifier
-    description: |
-      Observation ID of the last SOC-provided L2 spectral image
-      used to create the file. The format of the programmatic observation
-      identifier is "PPPPPCCAAASSSOOOVVVggsaaeee" where "PPPPP" is the
-      program number, "CC" is the execution plan number, "AAA" is the pass
+    description: >
+      The format of the programmatic observation identifier
+      is "PPPPPCCAAASSSOOOVVVggsaaeee" where "PPPPP" is the program
+      number, "CC" is the execution plan number, "AAA" is the pass
       number, "SSS" is the segment number, "OOO" is the observation
       number, "VVV" is the visit number, "gg" is the visit file group,
       "s" is the visit file sequence, "aa" is the visit file activity,
@@ -60,7 +59,7 @@ properties:
       destination: [WFISpec.visit_exptime, WFISpecLocation.visit_exptime]
   pa_aperture:
     title: Aperture Position Angle (deg)
-    description: |
+    description: >
       Position angle in degrees of the aperture ideal Y axis
       relative to the V3 axis of the spacecraft. This information
       comes from the Science Instrument Aperture File (SIAF) in the
