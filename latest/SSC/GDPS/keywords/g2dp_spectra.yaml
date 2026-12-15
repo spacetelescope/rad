@@ -48,7 +48,7 @@ properties:
       destination: [WFISpec.unit_wl]
   phot_filter_cut_off:
     title: Phot Filter Cut Off
-    description: The filter used for the G2DP magnitude cut off. Example value 'F158'.
+    description: The filter used for the G2DP magnitude cutoff. Example value 'F158'.
     type: string
     maxLength: 128
     archive_catalog:

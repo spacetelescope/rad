@@ -36,7 +36,7 @@ properties:
     title: Programmatic Observation Identifier
     description: >
       The format of the programmatic observation identifier
-      is "PPPPPCCAAASSSOOOVVVggsaaeee" where "PPPPP" is the program
+      is "PPPPPCCAAASSSOOOVVVggsaaeeee" where "PPPPP" is the program
       number, "CC" is the execution plan number, "AAA" is the pass
       number, "SSS" is the segment number, "OOO" is the observation
       number, "VVV" is the visit number, "gg" is the visit file group,
@@ -71,7 +71,7 @@ properties:
       destination: [WFISpec.pa_aperture, WFISpecLocation.pa_aperture]
   wcs_field_center_ra:
     title: Field Center RA
-    description: Right Ascension (deg) of the exposure's target position (pointing.target_ra), corrected by the G2DP WCS update. The same for all detectors in the exposure. The International Celestial Reference System (ICRS) is used. Example value '270.0'.
+    description: Right ascension (deg) of the exposure's target position (meta.pointing.target_ra), corrected by the G2DP WCS update. The same for all detectors in the exposure. The International Celestial Reference System (ICRS) is used. Example value '270.0'.
     type: number
     archive_catalog:
       datatype: float
@@ -79,7 +79,7 @@ properties:
         [WFISpec.wcs_field_center_ra, WFISpecLocation.wcs_field_center_ra]
   wcs_field_center_dec:
     title: Field Center Dec
-    description: Declination (deg) of the exposure's target position (pointing.target_dec), corrected by the G2DP WCS update. The same for all detectors in the exposure. The International Celestial Reference System (ICRS) is used. Example value '66.0'.
+    description: Declination (deg) of the exposure's target position (meta.pointing.target_dec), corrected by the G2DP WCS update. The same for all detectors in the exposure. The International Celestial Reference System (ICRS) is used. Example value '66.0'.
     type: number
     archive_catalog:
       datatype: float

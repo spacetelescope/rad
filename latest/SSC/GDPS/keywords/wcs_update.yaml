@@ -16,21 +16,21 @@ properties:
       destination: [WFISpec.delta_ra]
   delta_dec:
     title: delta_dec
-    description: Shift in Declination, in units of deg. Example value '-0.00008'.
+    description: Shift in Dec, in units of deg. Example value '-0.00008'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.delta_dec]
   std_ra:
     title: std_ra
-    description: Standard deviation for RA, in units of deg. Example value '0.00003'.
+    description: Standard deviation of the RA shift, in units of deg. Example value '0.00003'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.std_ra]
   std_dec:
     title: std_dec
-    description: Standard deviation for the Declination, in units of deg. Example value '0.00003'.
+    description: Standard deviation of the Dec shift, in units of deg. Example value '0.00003'.
     type: number
     archive_catalog:
       datatype: float
@@ -44,7 +44,7 @@ properties:
       destination: [WFISpec.delta_pa]
   std_pa:
     title: std_pa
-    description: Standard deviation for rotation (position angle), in units of deg. Example value '0.0005'.
+    description: Standard deviation of the rotation (position angle) shift, in units of deg. Example value '0.0005'.
     type: number
     archive_catalog:
       datatype: float

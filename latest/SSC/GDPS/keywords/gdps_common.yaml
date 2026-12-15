@@ -21,7 +21,7 @@ properties:
         [WFISpec.program, WFISpecCatalog.program, WFISpecLocation.program]
   program_complete:
     title: Program Complete
-    description: Identifies if this observation program is finished. Example value 'False'.
+    description: Identifies whether this observation program is finished. Example value 'False'.
     type: boolean
     archive_catalog:
       datatype: nchar(1)
@@ -33,7 +33,7 @@ properties:
         ]
   data_release_id:
     title: Data Release Identifier
-    description: A label for the data release (if applicable). This keyword is optional and only populated for data release products. Same keyword as meta.data_release_id in L3 files. Example value 'hlwas_2027'.
+    description: A label for the data release (if applicable). This keyword is optional and only populated for data release products. Same keyword as meta.data_release_id in the relevant input L3 or L4 file. Example value 'hlwas_2027'.
     type: string
     maxLength: 120
     archive_catalog:
@@ -50,7 +50,7 @@ properties:
       The region of the sky enclosed by the pixel data
       contained within this file. This is given as a polygon stored as
       a string with the vertices defined by a list of right ascension
-      and declination pairs in units of degrees. The International Celestial Reference System (ICRS) is used. Same keyword as meta.wcsinfo.s_region in L1, L2 and L3 files. Example value 'POLYGON ICRS 269.987 65.974 269.987 66.097 269.677 66.097 269.680 65.974'.
+      and declination pairs in units of degrees. The International Celestial Reference System (ICRS) is used. Same keyword as meta.wcsinfo.s_region in the relevant input L2, L3 or L4 file. Example value 'POLYGON ICRS 269.987 65.974 269.987 66.097 269.677 66.097 269.680 65.974'.
     type: string
     archive_catalog:
       datatype: nvarchar(max)
