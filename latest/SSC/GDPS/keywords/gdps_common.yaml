@@ -33,7 +33,7 @@ properties:
         ]
   data_release_id:
     title: Data Release Identifier
-    description: A label for the data release (if applicable). This keyword is optional and only populated for data release products. Same keyword as meta.data_release_id in the relevant input L3 or L4 file. Example value 'r1-wide'.
+    description: A label for the data release (if applicable). This keyword is optional and only populated for data release products. Same keyword as meta.data_release_id in the relevant input L3 or L4 file. Example value 'hlwas-wide-28a'.
     type: string
     maxLength: 120
     archive_catalog:
