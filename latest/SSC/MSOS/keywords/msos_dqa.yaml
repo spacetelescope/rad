@@ -10,7 +10,9 @@ properties:
   program:
     title: Program ID
     description: ID number assigned to the Roman Space Telescope program. Example value '00992'.
-    type: integer
+    anyOf:
+      - type: integer
+      - type: "null"
     archive_catalog:
       datatype: int
       destination: [WFIMSOSCatalog.program, WFIMSOSDQA.program]
@@ -41,93 +43,117 @@ properties:
   season:
     title: Season
     description: GBTDS season covered by the DQA artifact, when the artifact is season-specific. Example value 's01'.
-    type: string
-    maxLength: 3
+    anyOf:
+      - type: string
+        maxLength: 3
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(3)
       destination: [WFIMSOSCatalog.season, WFIMSOSDQA.season]
   sequence:
     title: Sequence
     description: Periodic processing epoch covered by the DQA artifact, when applicable. Example value 'e01'.
-    type: string
-    maxLength: 3
+    anyOf:
+      - type: string
+        maxLength: 3
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(3)
       destination: [WFIMSOSCatalog.sequence, WFIMSOSDQA.sequence]
   field:
     title: GBTDS Field
     description: GBTDS field covered by the DQA artifact, when field-specific. Example value 'f03'.
-    type: string
-    maxLength: 3
+    anyOf:
+      - type: string
+        maxLength: 3
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(3)
       destination: [WFIMSOSCatalog.field, WFIMSOSDQA.field]
   detector:
     title: Detector
     description: WFI detector covered by the DQA artifact, when detector-specific. Example value 'wfi05'.
-    type: string
-    maxLength: 5
+    anyOf:
+      - type: string
+        maxLength: 5
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(5)
       destination: [WFIMSOSCatalog.detector, WFIMSOSDQA.detector]
   optical_element:
     title: Optical Element
     description: WFI optical element covered by the DQA artifact, when applicable. Example value 'f146'.
-    type: string
-    maxLength: 4
+    anyOf:
+      - type: string
+        maxLength: 4
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(4)
       destination: [WFIMSOSCatalog.optical_element, WFIMSOSDQA.optical_element]
   counter:
     title: Counter
     description: Product counter from the DQA artifact filename when applicable. Example value '0100.2000'.
-    type: string
-    maxLength: 16
+    anyOf:
+      - type: string
+        maxLength: 16
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(16)
       destination: [WFIMSOSDQA.counter]
   object_id:
     title: Object ID
     description: Microlensing object identifier for event-specific DQA artifacts.
-    type: string
-    maxLength: 64
+    anyOf:
+      - type: string
+        maxLength: 64
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(64)
       destination: [WFIMSOSDQA.object_id]
   roman_name:
     title: Roman Name
     description: Roman object name for event-specific DQA artifacts.
-    type: string
-    maxLength: 128
+    anyOf:
+      - type: string
+        maxLength: 128
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(128)
       destination: [WFIMSOSDQA.roman_name]
   classification:
     title: Event Classification
     description: Event classification for event-specific DQA artifacts. Example value 'microlensing'.
-    type: string
-    maxLength: 64
+    anyOf:
+      - type: string
+        maxLength: 64
+      - type: "null"
     archive_catalog:
       datatype: nvarchar(64)
       destination: [WFIMSOSDQA.classification]
   ra:
     title: Right Ascension
     description: Right ascension of the DQA target in decimal degrees, when applicable.
-    type: number
+    anyOf:
+      - type: number
+      - type: "null"
     archive_catalog:
       datatype: float
       destination: [WFIMSOSDQA.ra]
   dec:
     title: Declination
     description: Declination of the DQA target in decimal degrees, when applicable.
-    type: number
+    anyOf:
+      - type: number
+      - type: "null"
     archive_catalog:
       datatype: float
       destination: [WFIMSOSDQA.dec]
   dqa_flag:
     title: DQA Flag
     description: Integer DQA quality flag summarized for the artifact when applicable.
-    type: integer
+    anyOf:
+      - type: integer
+      - type: "null"
     archive_catalog:
       datatype: int
       destination: [WFIMSOSDQA.dqa_flag]
