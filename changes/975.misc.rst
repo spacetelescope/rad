@@ -1,0 +1,2 @@
+Seasonal and Final variations for wfi_microlensing_dqa_photometry_level_4
+Report and Table variations for wfi_microlensing_object_periodic_catalog_dqa_level_4
