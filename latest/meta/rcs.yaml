@@ -1,7 +1,7 @@
 %YAML 1.1
 ---
 $schema: asdf://stsci.edu/datamodels/roman/schemas/rad_schema-2.0.0
-id: asdf://stsci.edu/datamodels/roman/schemas/meta/rcs-2.1.0
+id: asdf://stsci.edu/datamodels/roman/schemas/meta/rcs-2.2.0
 
 title: Relative Calibration System Information
 type: object
@@ -66,9 +66,9 @@ properties:
       The integrated number of counts of the light emitting
       diode (LED) selected in the program specification in the
       Astronomer's Proposal Tool (APT). Values are between 0 and
-      65,535 in units of DN.
-    type: integer
+      65,535 in units of electrons/second/pixel.
+    type: number
     archive_catalog:
-      datatype: int
+      datatype: float
       destination: [WFIExposure.counts]
 required: [active, electronics, bank, led, counts]

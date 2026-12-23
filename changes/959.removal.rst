@@ -1,0 +1,1 @@
+Remove the ``period`` keyword from the MSOS DQA keywords. ``sequence`` carries the same value.

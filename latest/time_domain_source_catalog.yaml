@@ -32,7 +32,7 @@ properties:
             type: array
             items:
               type: string
-        required: [image, forced_psf_catalogs, id_columns]
+        required: [forced_psf_catalogs, id_columns]
   source_catalog:
     title: Source Catalog
     description: |
@@ -40,7 +40,6 @@ properties:
     allOf:
       - tag: tag:astropy.org:astropy/table/table-1.*
       - $ref: asdf://stsci.edu/datamodels/roman/schemas/tables/time_domain_source_catalog_table-2.0.0
-
 required: [meta, source_catalog]
 flowStyle: block
 propertyOrder: [meta, source_catalog]

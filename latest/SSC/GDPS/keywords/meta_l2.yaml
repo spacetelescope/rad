@@ -8,33 +8,43 @@ extName: SSC
 type: object
 properties:
   segment:
-    title: Segment number
-    description: |
+    title: Segment Number
+    description: >
       Identifier for the segment. A segment is the sequence
       of activities produced by each iteration of an Astronomer's
       Proposal Tool (APT) segment plan in a pass. A segment may include
       multiple traversals of mosaic pattern(s), with element wheel moves
       occurring between observations. The allowed range of segment
-      numbers is 001 to 999 inclusive.
+      numbers is 001 to 999 inclusive. Same keyword as meta.observation.segment in L1 and L2 files. Example value '1'.
     type: integer
     archive_catalog:
       datatype: smallint
       destination: [WFISpec.segment, WFISpecLocation.segment]
   visit:
-    title: Visit number
-    description: |
+    title: Visit Number
+    description: >
       A visit is the smallest scheduling unit for Roman,
       which is a sequence of exposures executed without interruption,
       including dither patterns. A visit corresponds to one tile of the
       selected mosaic pattern. The allowed range of visit numbers is 001
-      to 999 inclusive.
+      to 999 inclusive. Same keyword as meta.observation.visit in L1 and L2 files. Example value '1'.
     type: integer
     archive_catalog:
       datatype: smallint
       destination: [WFISpec.visit, WFISpecLocation.visit]
   observation_id:
     title: Programmatic Observation Identifier
-    description: Observation ID of the last SOC-provided L2 spectral image used to create the file. Example value '0000101001001001001'
+    description: >
+      The format of the programmatic observation identifier
+      is "PPPPPCCAAASSSOOOVVVggsaaeeee" where "PPPPP" is the program
+      number, "CC" is the execution plan number, "AAA" is the pass
+      number, "SSS" is the segment number, "OOO" is the observation
+      number, "VVV" is the visit number, "gg" is the visit file group,
+      "s" is the visit file sequence, "aa" is the visit file activity,
+      and "eeee" is the exposure number. The observation identifier is
+      the complete concatenation of the visit_id +
+      visit_file_statement (visit_file_group + visit_file_sequence +
+      visit_file_activity) + exposure. Same keyword as meta.observation.observation_id in L1 and L2 files. Example value '0101201002001007001031050003'.
     type: string
     maxLength: 28
     archive_catalog:
@@ -42,9 +52,46 @@ properties:
       destination: [WFISpec.observation_id, WFISpecLocation.observation_id]
   exptime:
     title: Exposure time
-    description: Exposure time in seconds
+    description: Effective exposure time (s) of the L2 spectral image the product was made from. Same value as meta.exposure.effective_exposure_time in the input L2 file. Example value '190.22'.
     type: number
     archive_catalog:
       datatype: float
       destination: [WFISpec.visit_exptime, WFISpecLocation.visit_exptime]
-required: [segment, visit, observation_id, exptime]
+  pa_aperture:
+    title: Aperture Position Angle (deg)
+    description: >
+      Position angle in degrees of the aperture's ideal Y axis
+      relative to the V3 axis of the spacecraft. This information
+      comes from the Science Instrument Aperture File (SIAF) in the
+      Science Operations Center (SOC) Project Reference Database
+      (PRD). Same keyword as meta.pointing.pa_aperture in L1 and L2 files. Example value '-127.98'.
+    type: number
+    archive_catalog:
+      datatype: float
+      destination: [WFISpec.pa_aperture, WFISpecLocation.pa_aperture]
+  wcs_field_center_ra:
+    title: Field Center RA
+    description: Right ascension (deg) of the exposure's target position (meta.pointing.target_ra), corrected by the G2DP WCS update. The same for all detectors in the exposure. The International Celestial Reference System (ICRS) is used. Example value '270.0'.
+    type: number
+    archive_catalog:
+      datatype: float
+      destination:
+        [WFISpec.wcs_field_center_ra, WFISpecLocation.wcs_field_center_ra]
+  wcs_field_center_dec:
+    title: Field Center Dec
+    description: Declination (deg) of the exposure's target position (meta.pointing.target_dec), corrected by the G2DP WCS update. The same for all detectors in the exposure. The International Celestial Reference System (ICRS) is used. Example value '66.0'.
+    type: number
+    archive_catalog:
+      datatype: float
+      destination:
+        [WFISpec.wcs_field_center_dec, WFISpecLocation.wcs_field_center_dec]
+required:
+  [
+    segment,
+    visit,
+    observation_id,
+    exptime,
+    pa_aperture,
+    wcs_field_center_ra,
+    wcs_field_center_dec,
+  ]

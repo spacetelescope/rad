@@ -16,3 +16,23 @@ allOf:
   - $ref: asdf://stsci.edu/datamodels/roman/schemas/SSC/MSOS/keywords/msos_observation-1.0.0
   - $ref: asdf://stsci.edu/datamodels/roman/schemas/SSC/MSOS/keywords/msos_exposure-1.0.0
   - $ref: asdf://stsci.edu/datamodels/roman/schemas/SSC/MSOS/keywords/msos_region-1.0.0
+properties:
+  msos_dqa_version:
+    title: Msos DQA Software Version
+    description: Version of the MSOS DQA software (roman-msos-dqa repo) that set the DQA flags in the catalog, when applicable. Example value '4.1.6'.
+    anyOf:
+      - type: string
+        maxLength: 128
+      - type: "null"
+    archive_catalog:
+      datatype: nvarchar(128)
+      destination: [WFIMSOSCatalog.msos_dqa_version]
+  dqa_flag:
+    title: DQA Flag
+    description: Integer Daily DQA bit flag for the exposure and detector of the catalog, when applicable. 0 means no check failed.
+    anyOf:
+      - type: integer
+      - type: "null"
+    archive_catalog:
+      datatype: int
+      destination: [WFIMSOSCatalog.dqa_flag]
