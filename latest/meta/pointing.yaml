@@ -66,7 +66,7 @@ properties:
   bam_quaternion:
     title: Boresight orientation quaternion
     description: |
-      The quaternion of the boreshit orientation at the mid-point of the
+      The quaternion of the boresight orientation at the mid-point of the
       exposure. Determined by querying the engineering database for the
       mnemonics SCF_AC_SDR_QBJ_[1-4].
     type: array
