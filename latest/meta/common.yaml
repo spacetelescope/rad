@@ -24,7 +24,7 @@ allOf:
       observation:
         $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/observation-2.0.0
       pointing:
-        $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/pointing-2.0.0
+        $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/pointing-2.1.0
       program:
         $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/program-2.1.0
       ref_file:
