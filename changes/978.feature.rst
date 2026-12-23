@@ -1,0 +1,1 @@
+Added a BAM Quaternion keyword to the ``pointing`` schema.
