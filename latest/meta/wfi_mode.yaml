@@ -82,6 +82,6 @@ properties:
     title: Reference Read Added
     description: |
       A boolean indicator which, if true, indicates that the
-      reference read has been added.
+      reference read has been added to the downlinked science resultants.
     type: boolean
 required: [detector, optical_element, name]
