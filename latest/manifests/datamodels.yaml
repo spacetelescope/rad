@@ -102,8 +102,8 @@ tags:
     title: Integral nonlinearity correction reference schema
     description: |-
       Integral nonlinearity correction reference schema
-  - tag_uri: asdf://stsci.edu/datamodels/roman/tags/reference_files/inverselinearity-2.0.0
-    schema_uri: asdf://stsci.edu/datamodels/roman/schemas/reference_files/inverselinearity-2.0.0
+  - tag_uri: asdf://stsci.edu/datamodels/roman/tags/reference_files/inverselinearity-2.1.0
+    schema_uri: asdf://stsci.edu/datamodels/roman/schemas/reference_files/inverselinearity-2.1.0
     title: Inverse linearity correction reference schema
     description: |-
       Inverse linearity correction reference schema
@@ -112,8 +112,8 @@ tags:
     title: IPC kernel reference schema
     description: |-
       IPC kernel reference schema
-  - tag_uri: asdf://stsci.edu/datamodels/roman/tags/reference_files/linearity-2.0.0
-    schema_uri: asdf://stsci.edu/datamodels/roman/schemas/reference_files/linearity-2.0.0
+  - tag_uri: asdf://stsci.edu/datamodels/roman/tags/reference_files/linearity-2.1.0
+    schema_uri: asdf://stsci.edu/datamodels/roman/schemas/reference_files/linearity-2.1.0
     title: Linearity correction reference schema
     description: |-
       Linearity correction reference schema
