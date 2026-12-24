@@ -1,0 +1,1 @@
+Added Level 1 reference read and offset removal keywords to ``wfi_mode`` schema.

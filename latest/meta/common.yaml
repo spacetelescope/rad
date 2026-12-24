@@ -20,7 +20,7 @@ allOf:
       guide_star:
         $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/guidestar-2.1.0
       instrument:
-        $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/wfi_mode-2.0.0
+        $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/wfi_mode-2.1.0
       observation:
         $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/observation-2.0.0
       pointing:
