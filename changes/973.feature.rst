@@ -1,0 +1,2 @@
+Added optional ``meta.wcs`` (GWCS) to ``segmentation_map``,
+``mosaic_segmentation_map``, and ``multiband_segmentation_map`` schemas.
