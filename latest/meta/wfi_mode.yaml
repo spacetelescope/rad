@@ -75,8 +75,7 @@ properties:
     title: Data Encoding Offset Removed
     description: |
       A boolean indicator which, if true, indicates that the
-      Offset added to science resultants in downlinked data to avoid
-      clipping the noise at zero DN has been applied.
+      science resultants have been corrected by adding meta.instrument.data_encoding_offset to the raw downlinked values.
     type: boolean
   l1_reference_read_added:
     title: Reference Read Added
