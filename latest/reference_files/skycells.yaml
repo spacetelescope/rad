@@ -86,8 +86,21 @@ properties:
               in the +x direction instead.
             type: integer
             enum: [-1, 1]
-        required: [reftype, pedigree, description, author, useafter, telescope, origin, instrument,
-          nxy_skycell, skycell_border_pixels, pixel_scale, vparity]
+        required:
+          [
+            reftype,
+            pedigree,
+            description,
+            author,
+            useafter,
+            telescope,
+            origin,
+            instrument,
+            nxy_skycell,
+            skycell_border_pixels,
+            pixel_scale,
+            vparity,
+          ]
   projection_regions:
     tag: tag:stsci.edu:asdf/core/ndarray-1.*
     title: Information about each projection region
