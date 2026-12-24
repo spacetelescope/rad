@@ -32,7 +32,7 @@ properties:
             type: array
             items:
               type: string
-        required: [forced_psf_catalogs, id_columns]
+        required: [image, forced_psf_catalogs, id_columns]
   source_catalog:
     title: Source Catalog
     description: |
