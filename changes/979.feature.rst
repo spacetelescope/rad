@@ -1,0 +1,1 @@
+Added ``vparity`` keyword to ``skycells`` reference file schema.

@@ -24,7 +24,7 @@ VARCHAR_XFAILS = (
     "asdf://stsci.edu/datamodels/roman/schemas/meta/l3_common-2.1.0",
 )
 
-REF_COMMON_XFAILS = ("asdf://stsci.edu/datamodels/roman/schemas/reference_files/skycells-2.0.0",)
+REF_COMMON_XFAILS = ("asdf://stsci.edu/datamodels/roman/schemas/reference_files/skycells-2.1.0",)
 
 ARRAY_TAG_XFAILS = (
     # <resource uri>
@@ -43,6 +43,7 @@ REQUIRED_SKIPS = (
     "asdf://stsci.edu/datamodels/roman/schemas/CCSP/EXAMPLE/example_custom_product-1.1.0",
     "asdf://stsci.edu/datamodels/roman/schemas/CCSP/EXAMPLE/example_custom_product-2.0.0",
     "asdf://stsci.edu/datamodels/roman/schemas/time_domain_source_catalog-2.0.0",
+    "asdf://stsci.edu/datamodels/roman/schemas/time_domain_source_catalog-2.1.0",
 )
 
 NESTED_REQUIRED_SKIPS = (

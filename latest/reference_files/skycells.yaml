@@ -1,7 +1,7 @@
 %YAML 1.1
 ---
 $schema: asdf://stsci.edu/datamodels/roman/schemas/rad_schema-2.0.0
-id: asdf://stsci.edu/datamodels/roman/schemas/reference_files/skycells-2.0.0
+id: asdf://stsci.edu/datamodels/roman/schemas/reference_files/skycells-2.1.0
 
 title: Skycells Reference File Schema
 
@@ -78,6 +78,29 @@ properties:
               The size of the pixel at the tangent point as projected on the sky in linear pixels for
               both directions (e.g., it is assumed equal for both directions).
             type: number
+          vparity:
+            title: WCS Parity
+            description: |
+              Parity of the WCS. The standard astronomical convention of north pointing up and RA
+              increasing to the left corresponds to vparity = -1; vparity = +1 would have RA increasing
+              in the +x direction instead.
+            type: integer
+            enum: [-1, 1]
+        required:
+          [
+            reftype,
+            pedigree,
+            description,
+            author,
+            useafter,
+            telescope,
+            origin,
+            instrument,
+            nxy_skycell,
+            skycell_border_pixels,
+            pixel_scale,
+            vparity,
+          ]
   projection_regions:
     tag: tag:stsci.edu:asdf/core/ndarray-1.*
     title: Information about each projection region
