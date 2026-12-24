@@ -1,0 +1,1 @@
+Changed data type of linearity and inverse linearity ``coeffs`` to ``float64``.

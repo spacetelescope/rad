@@ -1,7 +1,7 @@
 %YAML 1.1
 ---
 $schema: asdf://stsci.edu/datamodels/roman/schemas/rad_schema-2.0.0
-id: asdf://stsci.edu/datamodels/roman/schemas/reference_files/linearity-2.0.0
+id: asdf://stsci.edu/datamodels/roman/schemas/reference_files/linearity-2.1.0
 
 title: Linearity Correction Reference Schema
 
@@ -29,7 +29,7 @@ properties:
       from the polynomial are in units of DN. The coefficients have units that
       contain various powers of DN.
     tag: tag:stsci.edu:asdf/core/ndarray-1.*
-    datatype: float32
+    datatype: float64
     exact_datatype: true
     # Dimensions: numcoeffs, ysize, xsize
     ndim: 3
