@@ -12,7 +12,7 @@ type: object
 properties:
   meta:
     allOf:
-      - $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/l3_catalog_common-2.1.0
+      - $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/l3_catalog_common-2.2.0
       - properties:
           association:
             $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/l3_association-2.0.0

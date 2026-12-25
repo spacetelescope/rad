@@ -12,7 +12,7 @@ type: object
 properties:
   meta:
     allOf:
-      - $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/l2_catalog_common-2.2.0
+      - $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/l2_catalog_common-2.3.0
       - properties:
           wcs:
             title: World Coordinate System (WCS)

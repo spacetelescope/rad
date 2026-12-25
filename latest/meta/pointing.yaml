@@ -1,7 +1,7 @@
 %YAML 1.1
 ---
 $schema: asdf://stsci.edu/datamodels/roman/schemas/rad_schema-2.0.0
-id: asdf://stsci.edu/datamodels/roman/schemas/meta/pointing-2.0.0
+id: asdf://stsci.edu/datamodels/roman/schemas/meta/pointing-2.1.0
 
 title: Spacecraft Pointing Information
 type: object
@@ -38,14 +38,13 @@ properties:
       "CALCULATED", then the pointing data were determined using the
       information in the engineering database.
     type: string
-    enum: [CALCULATED, PLANNED]
+    maxLength: 20
     sdf:
       special_processing: VALUE_REQUIRED
       source:
         origin: TBD
-    maxLength: 10
     archive_catalog:
-      datatype: nvarchar(10)
+      datatype: nvarchar(20)
       destination:
         [
           WFIExposure.pointing_engineering_source,
