@@ -7,7 +7,7 @@ title: Common metadata properties
 
 allOf:
   # Meta Variables
-  - $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/basic-2.0.0
+  - $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/basic-2.1.0
   - type: object
     properties:
       # Meta Objects
@@ -24,7 +24,7 @@ allOf:
       observation:
         $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/observation-2.0.0
       pointing:
-        $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/pointing-2.0.0
+        $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/pointing-2.1.0
       program:
         $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/program-2.1.0
       ref_file:
@@ -36,7 +36,7 @@ allOf:
       visit:
         $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/visit-2.2.0
       wcsinfo:
-        $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/wcsinfo-2.0.0
+        $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/wcsinfo-2.1.0
     required:
       [
         coordinates,

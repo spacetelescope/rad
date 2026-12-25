@@ -1,7 +1,7 @@
 %YAML 1.1
 ---
 $schema: asdf://stsci.edu/datamodels/roman/schemas/rad_schema-2.0.0
-id: asdf://stsci.edu/datamodels/roman/schemas/l1_face_guidewindow-2.1.0
+id: asdf://stsci.edu/datamodels/roman/schemas/l1_face_guidewindow-2.2.0
 
 title: Level 1 FACE Guide Star Window Information schema
 
@@ -13,7 +13,7 @@ type: object
 properties:
   meta:
     allOf:
-      - $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/guidewindow_common-2.0.0
+      - $ref: asdf://stsci.edu/datamodels/roman/schemas/meta/guidewindow_common-2.1.0
       - type: object
         properties:
           optical_element:
@@ -240,19 +240,7 @@ properties:
         type: array
         items:
           type: string
-          enum:
-            [
-              "NOT_CONFIGURED",
-              "STANDBY",
-              "WIM_ACQ_VW",
-              "WIM_ACQ_NA",
-              "WIM_TRK",
-              "WIM_TRK_S",
-              "WSM_ACQ_HC",
-              "WSM_ACQ_VC",
-              "WSM_TRK",
-              "WIM_DFC",
-            ]
+          maxLength: 25
     required:
       [
         delta,

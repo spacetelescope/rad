@@ -1,0 +1,1 @@
+Converted enums to strings for ``meta.wcsinfo.aperture_name``, ``meta.guide_window.fgs_modes_used``, ``meta.pointing.pointing_engineering_source``, ``meta.origin``, and ``l1_face_guidewindow.meta.fgs_op_phase``.
