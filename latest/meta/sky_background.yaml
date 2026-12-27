@@ -1,7 +1,7 @@
 %YAML 1.1
 ---
 $schema: asdf://stsci.edu/datamodels/roman/schemas/rad_schema-2.0.0
-id: asdf://stsci.edu/datamodels/roman/schemas/meta/sky_background-2.0.0
+id: asdf://stsci.edu/datamodels/roman/schemas/meta/sky_background-2.1.0
 
 title: Sky Background Information
 type: object
@@ -19,7 +19,7 @@ properties:
     description: |
       The method by which the sky background was determined.
     type: string
-    enum: ["None", "local", "global+match", "match", "global"]
+    maxLength: 25
   subtracted:
     title: Sky Background Subtraction Flag
     description: |
