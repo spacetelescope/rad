@@ -393,10 +393,9 @@ properties:
           The submitted proposal category of the program. The
           categories include calibration (CAL), core community survey
           (CCS), coronagraph technology demonstration (CGI), observatory
-          commissioning (COM), engineering (ENG), general astrophysics
-          survey (GAS), general investigator (GI), and observing conducted
-          at the direction of the National Aeronautics and Space
-          Administration (NASA).
+          commissioning (COM), engineering (ENG), general investigator (GI),
+          and observing conducted at the direction of the National
+          Aeronautics and Space Administration (NASA).
         anyOf:
           - type: string
             maxLength: 6
