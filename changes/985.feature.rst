@@ -1,0 +1,1 @@
+Added ``dq`` arrays to the ``gain`` and ``readnoise`` reference schemas.

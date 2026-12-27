@@ -92,8 +92,8 @@ tags:
     title: Flat reference schema
     description: |-
       Flat field information
-  - tag_uri: asdf://stsci.edu/datamodels/roman/tags/reference_files/gain-2.0.0
-    schema_uri: asdf://stsci.edu/datamodels/roman/schemas/reference_files/gain-2.0.0
+  - tag_uri: asdf://stsci.edu/datamodels/roman/tags/reference_files/gain-2.1.0
+    schema_uri: asdf://stsci.edu/datamodels/roman/schemas/reference_files/gain-2.1.0
     title: Gain reference schema
     description: |-
       Gain reference schema
@@ -127,8 +127,8 @@ tags:
     title: Pixel area reference schema
     description: |-
       Pixel area reference schema
-  - tag_uri: asdf://stsci.edu/datamodels/roman/tags/reference_files/readnoise-2.0.0
-    schema_uri: asdf://stsci.edu/datamodels/roman/schemas/reference_files/readnoise-2.0.0
+  - tag_uri: asdf://stsci.edu/datamodels/roman/tags/reference_files/readnoise-2.1.0
+    schema_uri: asdf://stsci.edu/datamodels/roman/schemas/reference_files/readnoise-2.1.0
     title: Read noise reference schema
     description: |-
       Read noise reference schema
