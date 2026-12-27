@@ -1,0 +1,1 @@
+Changed the ``method`` keyword from an enum to a string in the ``sky_background`` schema.
