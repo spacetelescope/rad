@@ -1,0 +1,1 @@
+Added ``image_flags2`` to the ``source_catalog_columns`` schema, as well as changing the type of ``image_flags`` to uint32.
