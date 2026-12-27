@@ -1,7 +1,7 @@
 %YAML 1.1
 ---
 $schema: asdf://stsci.edu/datamodels/roman/schemas/rad_schema-2.0.0
-id: asdf://stsci.edu/datamodels/roman/schemas/tables/source_catalog_columns-2.1.0
+id: asdf://stsci.edu/datamodels/roman/schemas/tables/source_catalog_columns-2.2.0
 
 title: Source catalog column definitions
 
@@ -63,13 +63,21 @@ definitions:
           datatype:
             enum: [int32]
   image_flags:
-    description: Image quality bit flags (0=good)
+    description: Image quality bit flags derived from dq arrays (0=good)
     unit: none
     properties:
       data:
         properties:
           datatype:
-            enum: [int32]
+            enum: [uint32]
+  image_flags2:
+    description: Image quality bit flags derived from dq2 arrays (0=good)
+    unit: none
+    properties:
+      data:
+        properties:
+          datatype:
+            enum: [uint32]
   label:
     description: Label of the source segment in the segmentation image
     unit: none
